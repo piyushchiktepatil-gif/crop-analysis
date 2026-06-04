@@ -1,0 +1,43 @@
+================================================================
+Feature Engineering Summary Report
+================================================================
+
+1. Original Features (7)
+----------------------------------------------------------------
+N, P, K, temperature, humidity, ph, rainfall
+
+2. Engineered Features Created
+----------------------------------------------------------------
+- NPK_sum = N + P + K
+- NPK_ratio = N / (P + K + 1)
+- temp_humidity_index = temperature * humidity / 100
+- ph_category: 0=acidic, 1=neutral, 2=alkaline
+- rainfall_category: 0=low, 1=moderate, 2=high
+- GDD_proxy = clip(temperature - 10, min=0)
+- WSI (Water Stress Index) = rainfall / (humidity + 1)
+- Polynomial Features (Degree 2) for Top 3 Orig: humidity^2, humidity K, humidity rainfall, K^2, K rainfall, rainfall^2
+- Interaction Features: N_x_temp, P_x_rain, K_x_humidity
+- Log Transforms: log_N, log_P, log_K, log_rainfall
+
+3. Top 10 Features by Mutual Information
+----------------------------------------------------------------
+1. humidity (MI: 1.7300)
+2. humidity^2 (MI: 1.7298)
+3. humidity K (MI: 1.6946)
+4. K_x_humidity (MI: 1.6946)
+5. humidity rainfall (MI: 1.6910)
+6. WSI (MI: 1.6688)
+7. log_K (MI: 1.6412)
+8. K^2 (MI: 1.6376)
+9. K (MI: 1.6374)
+10. rainfall (MI: 1.6242)
+
+4. Feature Set Comparison (RandomForest baseline)
+----------------------------------------------------------------
+Set A (Orig 7)   : Acc 0.9955 | 7 features
+Set B (All)      : Acc 0.9955 | 27 features
+Set C (Top 10)   : Acc 0.9591 | 10 features
+
+WINNING SET: Set A
+Total Final Features: 7
+================================================================

@@ -1,0 +1,4 @@
+Model,Baseline Accuracy,Tuned Accuracy,Improvement %,Best Params Summary
+RandomForest,0.9955,0.9955,+0.00%,"n_estimators=100, min_samples_split=1..."
+XGBoost,0.9864,0.9864,+0.00%,"subsample=0.7, n_estimators=100, max_..."
+LightGBM,0.9932,0.9955,+0.23%,"num_leaves=31, n_estimators=300, min_..."

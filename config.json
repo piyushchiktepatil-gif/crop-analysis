@@ -1,0 +1,20 @@
+{
+    "project_name": "AI-Powered Crop Recommendation System",
+    "version": "1.0.0",
+    "author": "Antigravity",
+    "description": "End-to-end ML pipeline for agricultural crop recommendation based on soil and weather data.",
+    "model_accuracy": 0.995,
+    "dataset_info": {
+        "rows": 2200,
+        "features": 7,
+        "n_classes": 22
+    },
+    "tech_stack": [
+        "Python",
+        "Pandas",
+        "Scikit-Learn",
+        "Matplotlib",
+        "Seaborn"
+    ],
+    "created_date": "2026-06-03"
+}

@@ -1,0 +1,45 @@
+================================================================
+Part 7 Hyperparameter Tuning Summary
+================================================================
+
+1. Models Tuned & Before/After Comparison
+----------------------------------------------------------------
+RandomForest    | Base: 0.9955 -> Tuned: 0.9955 (+0.00%)
+XGBoost         | Base: 0.9864 -> Tuned: 0.9864 (+0.00%)
+LightGBM        | Base: 0.9932 -> Tuned: 0.9955 (+0.23%)
+
+2. Best Hyperparameters Identified
+----------------------------------------------------------------
+[RandomForest]
+  n_estimators = 100
+  min_samples_split = 10
+  min_samples_leaf = 2
+  max_features = sqrt
+  max_depth = 30
+
+[XGBoost]
+  subsample = 0.7
+  n_estimators = 100
+  max_depth = 3
+  learning_rate = 0.05
+  colsample_bytree = 0.8
+
+[LightGBM]
+  num_leaves = 31
+  n_estimators = 300
+  min_child_samples = 30
+  max_depth = 20
+  learning_rate = 0.05
+
+
+3. Final Chosen Model
+----------------------------------------------------------------
+Model Name : RandomForest
+Reason     : Achieved the highest F1-Score after randomized and fine grid search.
+Saved To   : models/best_model_tuned.pkl
+
+4. Learning Curve Analysis
+----------------------------------------------------------------
+Interpretation: Well-Fitted
+(Training and validation scores converge to a high value with a small gap.)
+================================================================

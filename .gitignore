@@ -1,0 +1,23 @@
+# State and Models
+state/*.pkl
+models/*.pkl
+!models/best_model_tuned.pkl
+!models/scaler.pkl
+!models/le.pkl
+!models/label_mapping.pkl
+!models/feature_columns.pkl
+!models/crop_preprocessor.pkl
+
+# Data
+data/
+
+# Cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Env
+.env
+venv/
+env/

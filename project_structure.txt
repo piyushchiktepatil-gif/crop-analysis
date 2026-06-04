@@ -1,0 +1,107 @@
+Crop-Recommendation-ML/
+├── .gitignore
+├── CHANGELOG.md
+├── config.json
+├── Crop_recommendation.csv
+├── crop_recommendation_part1.py
+├── demo_samples.csv
+├── master_run.ps1
+├── part10_cli_app.py
+├── part11_github_prep.py
+├── part12_readme.py
+├── part1_setup.py
+├── part2_eda_stats.py
+├── part3_eda_visual.py
+├── part4_preprocessing.py
+├── part5_features.py
+├── part6_models.py
+├── part7_tuning.py
+├── part8_evaluation.py
+├── part9_pipeline.py
+├── plots_portfolio.zip
+├── project_state.pkl
+├── project_structure.txt
+├── README.md
+├── requirements.txt
+├── RESULTS.md
+├── run_demo.py
+├── test_suite.py
+│   ├── data/
+│   │   crop_recommendation.csv
+│   ├── models/
+│   │   baseline_decisiontree.pkl
+│   │   baseline_gaussiannb.pkl
+│   │   baseline_knn.pkl
+│   │   baseline_lightgbm.pkl
+│   │   baseline_logisticregression.pkl
+│   │   baseline_randomforest.pkl
+│   │   baseline_svc.pkl
+│   │   baseline_xgboost.pkl
+│   │   best_model_tuned.pkl
+│   │   crop_preprocessor.pkl
+│   │   feature_columns.pkl
+│   │   label_mapping.pkl
+│   │   le.pkl
+│   │   minmax_scaler.pkl
+│   │   scaler.pkl
+│   ├── plots/
+│   │   baseline_model_comparison.png
+│   │   boxplot_humidity.png
+│   │   boxplot_K.png
+│   │   boxplot_N.png
+│   │   boxplot_P.png
+│   │   boxplot_ph.png
+│   │   boxplot_rainfall.png
+│   │   boxplot_temperature.png
+│   │   category_comparison.png
+│   │   confidence_analysis.png
+│   │   confusion_matrices_baseline.png
+│   │   correlation_heatmap.png
+│   │   crop_sample_count.png
+│   │   crop_similarity_heatmap.png
+│   │   cv_10fold.png
+│   │   cv_boxplot.png
+│   │   feature_distributions.png
+│   │   feature_importance_mi.png
+│   │   feature_variance.png
+│   │   final_confusion_matrix.png
+│   │   learning_curve.png
+│   │   model_feature_importance.png
+│   │   npk_comparison.png
+│   │   pca_scatter.png
+│   │   radar_chart.png
+│   │   README.txt
+│   │   roc_curves.png
+│   │   shap_bar.png
+│   │   shap_summary.png
+│   │   validation_curve.png
+│   │   violin_plots.png
+│   ├── reports/
+│   │   baseline_results.csv
+│   │   baseline_summary.txt
+│   │   batch_predictions.csv
+│   │   cv_10fold_results.csv
+│   │   eda_stats_summary.txt
+│   │   feature_engineering_summary.txt
+│   │   feature_importance_mi.csv
+│   │   final_classification_report.csv
+│   │   final_evaluation_report.txt
+│   │   pipeline_report.txt
+│   │   preprocessing_report.csv
+│   │   report_model1_RandomForest.txt
+│   │   report_model2_GaussianNB.txt
+│   │   tuning_summary.csv
+│   │   tuning_summary.txt
+│   ├── state/
+│   │   project_state.pkl
+│   ├── utils/
+│   │   config.py
+│   │   feature_engineer.py
+│   │   label_utils.py
+│   │   pipeline_class.py
+│   │   preprocessor.py
+│   │   preprocessor_class.py
+│   │   state_manager.py
+│   │   tuner.py
+│   │   validator.py
+│   │   __init__.py

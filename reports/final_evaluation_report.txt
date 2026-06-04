@@ -1,0 +1,30 @@
+================================================================
+Part 8 Final Evaluation Report
+================================================================
+
+1. Overall Metrics
+----------------------------------------------------------------
+Accuracy  : 0.9955
+Precision : 0.9957
+Recall    : 0.9955
+F1-Score  : 0.9955
+MCC       : 0.9952
+Kappa     : 0.9952
+Mean AUC  : 1.0
+
+2. Crop Performance Highlights
+----------------------------------------------------------------
+Best Performing Crop : watermelon (0% Error Rate)
+Worst Performing Crop: blackgram (5.0% Error Rate)
+
+3. Top 3 Most Important Features (SHAP)
+----------------------------------------------------------------
+1. humidity
+2. N
+3. rainfall
+
+4. Confidence Stats
+----------------------------------------------------------------
+Mean Confidence (Correct) : 94.4% if 'mean_conf_correct' in locals() else 'N/A'
+Mean Confidence (Wrong)   : 56.9% if 'mean_conf_wrong' in locals() else 'N/A'
+================================================================
